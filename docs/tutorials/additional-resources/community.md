@@ -25,6 +25,7 @@ Below is a list of additional resources from the community.
 ## Trivy Kubernetes
 
 - [Using Trivy Kubernetes in OVHCloud documentation.](https://docs.ovh.com/gb/en/kubernetes/installing-trivy/)
+- [Container Escape: Privilege Escalation in Docker and Kubernetes](https://en.hackita.it/articoli/container-escape/) — a practical assessment of container isolation, Docker socket exposure, Linux capabilities, Kubernetes RBAC, and escape vectors; it also covers Trivy among defensive auditing tools.
 
 ## Comparisons
 
