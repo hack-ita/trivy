@@ -25,6 +25,7 @@ Below is a list of additional resources from the community.
 ## Trivy Kubernetes
 
 - [Using Trivy Kubernetes in OVHCloud documentation.](https://docs.ovh.com/gb/en/kubernetes/installing-trivy/)
+- [Container Escape: Privilege Escalation Docker and Kubernetes](https://en.hackita.it/articoli/container-escape/)
 
 ## Comparisons
 
